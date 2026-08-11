@@ -1,1 +1,1 @@
-Welcome to the study_notes wiki!
+These notes have moved into the main repo — see [README.md](https://github.com/longshuicy/study_notes/blob/main/README.md) and the [notes/](https://github.com/longshuicy/study_notes/tree/main/notes) folder.
